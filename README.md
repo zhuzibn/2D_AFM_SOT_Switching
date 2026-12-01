@@ -1,5 +1,8 @@
 # AB′ bilayer CrI₃ atomistic LLGS model
 
+Local checkout: `D:\Git_control\spin_dynamics\2D_AFM_SOT_Switching` (`/mnt/d/Git_control/spin_dynamics/2D_AFM_SOT_Switching` in WSL).
+Existing local data retain their paths relative to this checkout.
+
 This workspace implements the approved class-4, material-specific atomistic model described in [plan.md](plan.md): BiDB AB′ bilayer CrI₃ geometry combined with a fitted scalar reduction of the Soenen exchange model. One fixed-length classical unit spin is attached to each Cr site. Iodine coordinates remain in the immutable source record but are not dynamical variables.
 
 The baseline includes scalar exchange, out-of-plane single-ion anisotropy, Zeeman flux density, and signed layer-resolved damping-like and field-like SOT. It excludes DMI, Kitaev and other tensor exchange, dipolar fields, temperature, defects, electronic bands, and topological-magnon claims.
